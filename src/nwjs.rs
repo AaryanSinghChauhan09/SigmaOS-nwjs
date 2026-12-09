@@ -70,8 +70,9 @@ pub struct NwManifest {
 
 // ---------- tiny JSON (same subset as needed) ----------
 
+/// Minimal JSON value.
 #[derive(Debug, Clone, PartialEq)]
-enum J {
+pub enum J {
     Null,
     Bool(bool),
     Num(f64),
