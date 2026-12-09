@@ -1,5 +1,9 @@
 #![forbid(unsafe_code)]
 //! NW.js desktop web runtime integration for SigmaOS
+
+/// NW.js domain model: package.json window/chromium-args config + security audit.
+pub mod nwjs;
+
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
