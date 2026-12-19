@@ -1,6 +1,6 @@
 ---
 name: sigmaos-nwjs-maintenance
-description: Maintain SigmaOS-nwjs (system): NW.js desktop web runtime integration for SigmaOS
+description: "Maintain SigmaOS-nwjs (system): NW.js desktop web runtime integration for SigmaOS"
 ---
 
 # SigmaOS-nwjs Maintenance & Parity Skill
